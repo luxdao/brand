@@ -5,7 +5,7 @@ import type { BrandConfig, RuntimeConfig } from './brand-types'
  * Import this in your app to read brand values after loading.
  *
  * Usage (in any Lux app — exchange, bridge, explorer, wallet, pay):
- *   import { brand, loadBrand } from '@luxfi/brand/loader'
+ *   import { brand, loadBrand } from '@luxdao/brand/loader'
  *   await loadBrand()
  *   console.log(brand.name) // "Lux Exchange"
  */
@@ -180,16 +180,16 @@ function applyDomSideEffects(config: RuntimeConfig): void {
 /** Validate a parsed tenant config. Fails loud on missing required fields. */
 export function validate(config: RuntimeConfig): RuntimeConfig {
   if (!config || typeof config !== 'object') {
-    throw new Error('[@luxfi/brand] tenant config must be an object')
+    throw new Error('[@luxdao/brand] tenant config must be an object')
   }
   if (!config.brand || typeof config.brand !== 'object') {
-    throw new Error('[@luxfi/brand] tenant config missing required "brand" object')
+    throw new Error('[@luxdao/brand] tenant config missing required "brand" object')
   }
   const required: (keyof BrandConfig)[] = ['name', 'appDomain', 'supportEmail']
   for (const k of required) {
     const v = config.brand[k]
     if (typeof v !== 'string' || v.length === 0) {
-      throw new Error(`[@luxfi/brand] tenant config missing required brand.${String(k)}`)
+      throw new Error(`[@luxdao/brand] tenant config missing required brand.${String(k)}`)
     }
   }
   return config
@@ -226,7 +226,7 @@ async function loadBundled(source: NamedBrandSource): Promise<RuntimeConfig> {
 
 async function fetchJson(url: string): Promise<RuntimeConfig> {
   const res = await fetch(url)
-  if (!res.ok) throw new Error(`[@luxfi/brand] failed to load ${url}: ${res.status}`)
+  if (!res.ok) throw new Error(`[@luxdao/brand] failed to load ${url}: ${res.status}`)
   return (await res.json()) as RuntimeConfig
 }
 

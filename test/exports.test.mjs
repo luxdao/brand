@@ -2,7 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert'
 import * as brand from '../dist/index.mjs'
 
-test('@luxfi/brand exports required branding components and SVG strings', () => {
+test('@luxdao/brand exports required branding components and SVG strings', () => {
   // SVG strings
   assert.strictEqual(typeof brand.logo, 'string', 'brand.logo should be string')
   assert.strictEqual(typeof brand.wordmark, 'string', 'brand.wordmark should be string')

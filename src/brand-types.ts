@@ -4,7 +4,7 @@
  * for Lux branding, theming, chain config, and service endpoints.
  *
  * Used by:
- * - @luxfi/brand (this package)
+ * - @luxdao/brand (this package)
  * - Runtime consumers in Lux apps
  */
 

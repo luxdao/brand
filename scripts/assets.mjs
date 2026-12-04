@@ -1,4 +1,4 @@
-// The marks live in @luxfi/logo. This package POINTS at them and carries no copy.
+// The marks live in @luxdao/logo. This package POINTS at them and carries no copy.
 //
 // It used to carry one, and that copy was a placeholder for months — a black
 // square with the letter L set in a system font. It RENDERED, which is what made
@@ -8,7 +8,7 @@
 //
 // So there is one home. What is checkable here is that the pointer is honest:
 //
-//   1. every *Url pointing into @luxfi/logo names the version this package
+//   1. every *Url pointing into @luxdao/logo names the version this package
 //      DEPENDS on — one fact, not two that must be remembered together
 //   2. no *Url floats on @latest, which jsDelivr resolves once and caches for a
 //      week, so what a brand renders is decided by a cache nobody controls
@@ -20,9 +20,9 @@ import { join, dirname } from 'node:path'
 const require = createRequire(import.meta.url)
 const pkg = JSON.parse(readFileSync(join(process.cwd(), 'package.json'), 'utf8'))
 const brand = JSON.parse(readFileSync(join(process.cwd(), 'brand.json'), 'utf8')).brand
-const want = pkg.dependencies?.['@luxfi/logo']
+const want = pkg.dependencies?.['@luxdao/logo']
 // exports maps hide package.json; resolve the entry and walk up.
-const logoRoot = join(dirname(require.resolve('@luxfi/logo')), '..')
+const logoRoot = join(dirname(require.resolve('@luxdao/logo')), '..')
 
 let failed = 0
 const urls = Object.entries(brand).filter(([k, v]) => /Url$/.test(k) && typeof v === 'string')
@@ -36,13 +36,13 @@ for (const [field, url] of urls) {
   if (!m) continue
   const [, version, rel] = m
   if (version !== want) {
-    console.error(`DRIFT: ${field} names @luxfi/logo@${version}, package.json depends on ${want}`)
+    console.error(`DRIFT: ${field} names @luxdao/logo@${version}, package.json depends on ${want}`)
     failed++
   }
   try { readFileSync(join(logoRoot, rel)) } catch {
-    console.error(`MISSING: ${field} names ${rel}, which @luxfi/logo@${want} does not contain`)
+    console.error(`MISSING: ${field} names ${rel}, which @luxdao/logo@${want} does not contain`)
     failed++
   }
 }
 if (failed) process.exit(1)
-console.log(`>> ${urls.length} url(s) pinned to @luxfi/logo@${want}, every asset present`)
+console.log(`>> ${urls.length} url(s) pinned to @luxdao/logo@${want}, every asset present`)

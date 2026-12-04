@@ -1,5 +1,5 @@
 /**
- * @luxfi/brand - Official brand assets and design system for Lux
+ * @luxdao/brand - Official brand assets and design system for Lux
  */
 
 export * from './colors'
@@ -16,7 +16,7 @@ export {
   LuxLogo,
   LuxWordmark,
   LuxFavicon,
-} from '@luxfi/logo'
+} from '@luxdao/logo'
 export * from './tokens'
 export * from './themes'
 export * from './utils'

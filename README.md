@@ -1,21 +1,21 @@
 <p align="center"><img src=".github/hero.svg" alt="brand" width="880"></p>
 
-# @luxfi/brand
+# @luxdao/brand
 
-[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/brand&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/brand&ref=main&action=edit)
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/brand&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/brand&ref=main&action=edit)
 
 Brand assets, design tokens, and runtime config for Lux.
 
 ## Install
 
 ```bash
-pnpm add @luxfi/brand
+pnpm add @luxdao/brand
 ```
 
 ## Usage
 
 ```ts
-import { brand, colors, typography, logos, applyTheme } from '@luxfi/brand'
+import { brand, colors, typography, logos, applyTheme } from '@luxdao/brand'
 
 // Runtime brand config (from brand.json)
 brand.brand.name        // "Lux Exchange"
@@ -40,7 +40,7 @@ The platform uses ▼ as the universal default mark. When no brand is configured
 
 | Org | Package | Name |
 |-----|---------|------|
-| Lux | `@luxfi/brand` | Lux Exchange |
+| Lux | `@luxdao/brand` | Lux Exchange |
 | Zoo | `@zooai/brand` | Zoo Exchange |
 | Hanzo | `@hanzoai/brand` | Hanzo |
 
@@ -51,7 +51,7 @@ White-label users of the OSS Lux brand system bring their own brand package; the
 
 ## Logo
 
-The ▼ triangle mark is in `@luxfi/logo`. This package re-exports it via `logos`.
+The ▼ triangle mark is in `@luxdao/logo`. This package re-exports it via `logos`.
 
 ## License
 

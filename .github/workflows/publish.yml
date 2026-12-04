@@ -1,6 +1,6 @@
 name: Publish to npm
 
-# Fires on `v*` tag push. Publishes @luxfi/brand to npmjs.org.
+# Fires on `v*` tag push. Publishes @luxdao/brand to npmjs.org.
 # Requires repo secret `NPM_TOKEN` (npm automation token with publish scope).
 
 on:

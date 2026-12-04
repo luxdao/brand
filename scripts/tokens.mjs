@@ -37,7 +37,7 @@ const css = `/* GENERATED from brand.json by scripts/tokens.mjs — do not edit.
 
    Import AFTER @hanzo/design/styles.css:
      @import "@hanzo/design/styles.css";
-     @import "@luxfi/brand/tokens.css";
+     @import "@luxdao/brand/tokens.css";
 
    Only what a brand owns is here — ground, ink, accent, edges. The radius scale,
    the type ramp, spacing, motion and z stay @hanzo/design's. */

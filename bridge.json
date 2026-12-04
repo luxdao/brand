@@ -15,10 +15,10 @@
     "privacyUrl": "https://lux.network/privacy",
     "supportEmail": "hi@lux.network",
     "twitter": "https://x.com/luxfi",
-    "github": "https://github.com/luxfi",
+    "github": "https://github.com/luxdao",
     "discord": "https://discord.gg/lux",
-    "logoUrl": "https://cdn.jsdelivr.net/npm/@luxfi/brand@latest/assets/logo/logo.svg",
-    "faviconUrl": "https://cdn.jsdelivr.net/npm/@luxfi/brand@latest/assets/logo/favicon.png",
+    "logoUrl": "https://cdn.jsdelivr.net/npm/@luxdao/brand@latest/assets/logo/logo.svg",
+    "faviconUrl": "https://cdn.jsdelivr.net/npm/@luxdao/brand@latest/assets/logo/favicon.png",
     "primaryColor": "#000000",
     "theme": {
       "light": {
